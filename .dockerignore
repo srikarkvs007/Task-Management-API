@@ -1,0 +1,8 @@
+.git
+.idea
+.vscode
+target
+*.zip
+.env
+.env.*
+.DS_Store
