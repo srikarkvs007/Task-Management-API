@@ -3,6 +3,7 @@ services:
     name: task-management-api
     runtime: docker
     plan: free
+    region: singapore
     dockerfilePath: ./Dockerfile
     dockerContext: .
     healthCheckPath: /api/users
